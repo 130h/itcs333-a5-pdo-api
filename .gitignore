@@ -1,0 +1,6 @@
+tests/vendor/
+vendor/
+data/
+.DS_Store
+*.log
+*.sqlite
